@@ -11,10 +11,12 @@ import PemilihanBenih from "./pages/PemilihanBenih";
 import Pemupukan from "./pages/Pemupukan";
 import PengendalianHama from "./pages/PengendalianHama";
 import Berita from "./pages/Berita";
+import BeritaDetail from "./pages/BeritaDetail";
 import Forum from "./pages/Forum";
 import ForumDetail from "./pages/ForumDetail";
 import Tentang from "./pages/Tentang";
 import Kontak from "./pages/Kontak";
+import FAQ from "./pages/FAQ";
 import Profile from "./pages/Profile";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
@@ -47,10 +49,12 @@ const App = () => {
             <Route path="/edukasi/pemupukan" element={<Layout><Pemupukan /></Layout>} />
             <Route path="/edukasi/pengendalian-hama" element={<Layout><PengendalianHama /></Layout>} />
             <Route path="/berita" element={<Layout><Berita /></Layout>} />
+            <Route path="/berita/:id" element={<Layout><BeritaDetail /></Layout>} />
             <Route path="/forum" element={<Layout><Forum /></Layout>} />
             <Route path="/forum/:id" element={<Layout><ForumDetail /></Layout>} />
             <Route path="/tentang" element={<Layout><Tentang /></Layout>} />
             <Route path="/kontak" element={<Layout><Kontak /></Layout>} />
+            <Route path="/faq" element={<Layout><FAQ /></Layout>} />
             <Route path="/profile" element={<Layout><Profile /></Layout>} />
             <Route path="*" element={<Layout><NotFound /></Layout>} />
           </Routes>

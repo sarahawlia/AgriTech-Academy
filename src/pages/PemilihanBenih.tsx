@@ -75,12 +75,12 @@ const PemilihanBenih = () => {
               <p className="text-muted-foreground mb-4">
                 Pilih varietas yang memiliki resistensi alami terhadap hama dan penyakit yang umum di daerah Anda. Ini akan mengurangi ketergantungan pada pestisida dan meningkatkan produktivitas.
               </p>
-              <div className="bg-accent/10 p-4 rounded-lg">
+              <div className="bg-green-50 border border-green-200 p-4 rounded-lg">
                 <div className="flex items-start gap-2">
-                  <AlertCircle className="h-5 w-5 text-accent mt-0.5 flex-shrink-0" />
+                  <AlertCircle className="h-5 w-5 text-green-600 mt-0.5 flex-shrink-0" />
                   <div>
-                    <p className="font-medium text-accent-foreground">Tips Penting</p>
-                    <p className="text-sm text-muted-foreground mt-1">
+                    <p className="font-medium text-green-900">Tips Penting</p>
+                    <p className="text-sm text-green-800 mt-1">
                       Konsultasikan dengan petani lokal atau penyuluh pertanian untuk mengetahui hama dan penyakit yang umum di wilayah Anda.
                     </p>
                   </div>

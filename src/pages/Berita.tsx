@@ -2,6 +2,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Calendar, TrendingUp } from "lucide-react";
 import { useQuery } from "@tanstack/react-query";
 import { fetchArticles, Article } from "@/lib/api";
+import { useNavigate } from "react-router-dom";
 
 const fallbackArticles: Article[] = [
   {
@@ -31,6 +32,7 @@ const fallbackArticles: Article[] = [
 ];
 
 const Berita = () => {
+  const navigate = useNavigate();
   const { data, isLoading, isError } = useQuery({
     queryKey: ['articles'],
     queryFn: () => fetchArticles(1, 12),
@@ -73,6 +75,7 @@ const Berita = () => {
             <Card 
               key={article.id ?? index}
               className="hover-lift card-shadow hover:card-shadow-hover transition-all cursor-pointer"
+              onClick={() => navigate(`/berita/${article.id}`)}
             >
               <CardHeader>
                 <div className="flex items-center justify-between mb-3">

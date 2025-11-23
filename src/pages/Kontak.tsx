@@ -248,9 +248,11 @@ const Kontak = () => {
           <p className="text-muted-foreground mb-6">
             Sebelum menghubungi kami, mungkin jawaban Anda sudah ada di halaman FAQ
           </p>
-          <Button variant="outline" size="lg">
-            Lihat FAQ
-          </Button>
+          <a href="/faq">
+            <Button variant="outline" size="lg">
+              Lihat FAQ
+            </Button>
+          </a>
         </div>
       </div>
     </div>

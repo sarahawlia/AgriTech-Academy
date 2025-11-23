@@ -118,9 +118,11 @@ const Edukasi = () => {
         <p className="text-lg mb-6 opacity-95 max-w-2xl mx-auto">
           Jika Anda baru memulai, kami sarankan untuk mempelajari modul secara berurutan mulai dari Teknik Menanam hingga Pengendalian Hama & Penyakit
         </p>
-        <Button size="lg" variant="secondary">
-          Hubungi Kami
-        </Button>
+        <Link to="/kontak">
+          <Button size="lg" variant="secondary">
+            Hubungi Kami
+          </Button>
+        </Link>
       </div>
     </div>
   );
