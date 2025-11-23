@@ -1,73 +1,63 @@
-# Welcome to your Lovable project
+# AgriTech-Academy
+Platform pembelajaran berbasis teknologi untuk pengembangan pertanian digital dan smart farming.
 
-## Project info
+# 🚀 Ringkasan
+AgriTech-Academy bertujuan untuk:
+1. Meningkatkan kompetensi petani dan tenaga agrikultur dalam menggunakan teknologi digital seperti IoT, Big Data, dan AI dalam pertanian.
+2. Menyediakan materi pembelajaran, modul interaktif, dan komunitas untuk transformasi pertanian ke arah smart farming.
+3. Mendorong adopsi solusi pertanian yang efisien, berkelanjutan, dan ramah lingkungan.
 
-**URL**: https://lovable.dev/projects/effdc7cb-498c-4df6-bb20-5f1061c542df
+# 🎯 Fitur Utama
+1. Modul pembelajaran berbasis web menggunakan teknologi modern (lihat bagian Teknologi di bawah).
+2. Dashboard interaktif untuk pelacakan kemajuan peserta.
+3. Forum atau komunitas untuk tukar pengalaman dan best-practice.
+4. Integrasi dengan data lapangan (sensor IoT) untuk simulasi smart farming (opsional, pengembangan lanjut).
+5. Responsif dan mobile-friendly.
 
-## How can I edit this code?
+# 🛠 Teknologi yang Digunakan
+- Frontend: React + TypeScrip
+- Build tool: Vit
+- Styling: Tailwind CS
+- Komponen UI: shadcn‑ui
+- Konfigurasi: tsconfig, vite.config, dll
+- Manajemen dependensi: package.json, package-lock.json, atau bun.lockb (tergantung pilihan bundler)
+Catatan: Repositori menunjukkan file bun.lockb, jadi mungkin juga menggunakan Bun sebagai runtime/dependensi. 
+GitHub
 
-There are several ways of editing your application.
+# 🚧 Instalasi & Jalankan Lokal
+1. Clone repositori:
+   git clone https://github.com/sarahawlia/AgriTech-Academy.git
+   cd AgriTech-Academy
+2. Instal dependensi:
+   npm install
+   
+   atau jika menggunakan Bun:
+   bun install
+   1. Jalankan server pengembangan:
+      npm run dev
+   2. Buka browser ke http://localhost:3000 (atau port yang muncul di terminal).
+      Mulai edit dan kembangkan sesuai kebutuhan.
 
-**Use Lovable**
+📦 Deploy
+Setelah selesai pengembangan, jalankan build:
+npm run build
+Deploy hasil build ke hosting pilihan Anda (misalnya Vercel, Netlify, atau server sendiri).
+Jika menggunakan domain khusus, hubungkan melalui pengaturan deploy sesuai provider.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/effdc7cb-498c-4df6-bb20-5f1061c542df) and start prompting.
+# 🧩 Struktur Direktori
+/public        → aset publik (gambar, iklan, dll)  
+/src           → semua kode sumber aplikasi  
+  ├─ components → komponen UI  
+  ├─ pages      → halaman aplikasi  
+  ├─ styles     → styling khusus  
+.gitignore  
+package.json  
+bun.lockb / package-lock.json  
+vite.config.ts  
+tsconfig.json  
 
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/effdc7cb-498c-4df6-bb20-5f1061c542df) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+# 🧑‍💼 Siapa yang Cocok Menggunakan?
+- Pelajar dan mahasiswa yang tertarik dengan agri-tech dan smart farming.
+- Petani, penyuluh pertanian atau praktisi agrikultur yang ingin memperluas skill ke teknologi digital.
+- Pengembang atau startup yang ingin membuat solusi pembelajaran pertanian berbasis teknologi.
+- Institusi pendidikan atau organisasi sosial (seperti foundation) yang ingin mengadakan program pelatihan pertanian digital.
